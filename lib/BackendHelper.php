@@ -779,11 +779,16 @@ class BackendHelper
      * @param bool $readonly true if field should have readonly attribute
      * @param bool $use_wysiwyg Use WYSIWYG Editor
      * @param string|null $tinyProfile Optional TinyMCE profile name (overrides default when TinyMCE is active)
+     * @param string|null $notice Optional notice shown directly below the label (useful when a WYSIWYG editor pushes a following note far down)
      */
-    public static function form_textarea($message_id, $fieldname, $value, $rows = 5, $required = false, $readonly = false, $use_wysiwyg = true, ?string $tinyProfile = null): void
+    public static function form_textarea($message_id, $fieldname, $value, $rows = 5, $required = false, $readonly = false, $use_wysiwyg = true, ?string $tinyProfile = null, ?string $notice = null): void
     {
         echo '<dl class="rex-form-group form-group" id="'. $fieldname .'">';
-        echo '<dt><label>' . rex_i18n::msg($message_id) . '</label></dt>';
+        echo '<dt><label>' . rex_i18n::msg($message_id) . '</label>';
+        if (null !== $notice && '' !== $notice) {
+            echo '<p class="rex-note">'. $notice .'</p>';
+        }
+        echo '</dt>';
         $wysiwyg_class = ' ';
         if ($use_wysiwyg) {
             $wysiwyg_class .= self::getWYSIWYGEditorClass($tinyProfile);
