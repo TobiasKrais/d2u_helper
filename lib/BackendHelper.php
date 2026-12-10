@@ -784,20 +784,17 @@ class BackendHelper
     public static function form_textarea($message_id, $fieldname, $value, $rows = 5, $required = false, $readonly = false, $use_wysiwyg = true, ?string $tinyProfile = null, ?string $notice = null): void
     {
         echo '<dl class="rex-form-group form-group" id="'. $fieldname .'">';
-        echo '<dt><label>' . rex_i18n::msg($message_id) . '</label>';
-        if (null !== $notice && '' !== $notice) {
-            echo '<p class="rex-note">'. $notice .'</p>';
-        }
-        echo '</dt>';
+        echo '<dt><label>' . rex_i18n::msg($message_id) . '</label></dt>';
         $wysiwyg_class = ' ';
         if ($use_wysiwyg) {
             $wysiwyg_class .= self::getWYSIWYGEditorClass($tinyProfile);
         }
+        $notice_html = (null !== $notice && '' !== $notice) ? '<p class="rex-note">'. $notice .'</p>' : '';
         if ($readonly) {
-            echo '<dd><div class="form-control" style="height: 100px;overflow-y: scroll">'. $value .'</div>'
+            echo '<dd>'. $notice_html .'<div class="form-control" style="height: 100px;overflow-y: scroll">'. $value .'</div>'
                 . '<input type="hidden" name="' . $fieldname . '" value="'. rex_escape((string) $value, 'html_attr') .'"></dd>';
         } else {
-            echo '<dd><textarea cols="1" rows="' . $rows . '" class="form-control' . $wysiwyg_class . '" name="' . $fieldname . '" data-lang="de"';
+            echo '<dd>'. $notice_html .'<textarea cols="1" rows="' . $rows . '" class="form-control' . $wysiwyg_class . '" name="' . $fieldname . '" data-lang="de"';
             // Required can only be activated if WYSIWYG Editor is not activated
             if ($required && !$use_wysiwyg) {
                 echo ' required';
