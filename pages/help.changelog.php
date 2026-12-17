@@ -17,6 +17,9 @@
 	</div>
 	<header class="panel-heading"><div class="panel-title">D2U Helper Changelog</div></header>
 	<div class="panel-body">
+		<p>2.4.1-DEV</p>
+		<ul>
+		</ul>
 		<p>2.4.0</p>
 		<ul>
 			<li>Neu: Template 04-7 „Top Navigation Template (BS5)“ hinzugefügt. Aufbau ohne Headerfoto: oben Navigation mit Logo links, Menü mittig sowie Sprachwähler und Dark-Mode-Schalter rechts; darunter direkt Breadcrumbs (falls aktiviert) und Seiteninhalt. Footer-Ausgabe weiter über die bestehenden Einstellungen.</li>
