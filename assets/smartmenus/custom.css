@@ -1,4 +1,12 @@
 /* design-to-use theme */
+:root {
+  --smartmenu-disabled-color: #cccccc;
+}
+
+[data-bs-theme="dark"] {
+  --smartmenu-disabled-color: #dce9ef;
+}
+
 #main-menu {
 	min-width: 250px;
 	max-width: 100%;
@@ -32,7 +40,7 @@
   color: var(--navi-color-hover-font);
 }
 .sm-simple a.disabled {
-  color: #cccccc;
+  color: var(--smartmenu-disabled-color);
 }
 .sm-simple a .sub-arrow {
   position: absolute;
@@ -147,7 +155,7 @@
   }
   .sm-simple a.disabled {
     background: #fff;
-    color: #cccccc;
+    color: var(--smartmenu-disabled-color);
   }
   .sm-simple a.has-submenu {
     padding-right: 32px;

@@ -230,6 +230,9 @@ function addD2UHelperTOC(rex_extension_point $ep): void
 function appendToPageD2UHelperFiles(rex_extension_point $ep): void
 {
     $addon = rex_addon::get('d2u_helper');
+    $current_template_is_bs5 = rex_d2u_helper_is_current_bs5_template();
+    $configured_menu = (string) $addon->getConfig('include_menu');
+    $menu_assets_allowed = 'none' !== $configured_menu && !($current_template_is_bs5 && 'bs5' !== $configured_menu);
 
     // If insertion should be prevented, detect class "prevent_d2u_helper_styles"
     if (str_contains($ep->getSubject(), 'prevent_d2u_helper_styles')) {
@@ -240,12 +243,12 @@ function appendToPageD2UHelperFiles(rex_extension_point $ep): void
     $insert_body = '';
     // Vor dem </head> einfügen
     // Consider module css or menu css
-    if (((bool) $addon->getConfig('include_module', false) && '' !== FrontendHelper::getModulesCSS()) || 'none' !== (string) $addon->getConfig('include_menu')) {
+    if (((bool) $addon->getConfig('include_module', false) && '' !== FrontendHelper::getModulesCSS()) || $menu_assets_allowed) {
         $insert_head .= '<link rel="stylesheet" type="text/css" href="'. FrontendHelper::getHelperCSSUrl() .'" />' . PHP_EOL;
     }
 
     // Menu stuff in header
-    if ('none' !== (string) $addon->getConfig('include_menu')) {
+    if ($menu_assets_allowed) {
         $insert_head .= '<script src="'. FrontendHelper::getHelperJSUrl('head') .'"></script>' . PHP_EOL;
     }
 
@@ -257,6 +260,22 @@ function appendToPageD2UHelperFiles(rex_extension_point $ep): void
         $insert_body .= '<script src="'. FrontendHelper::getHelperJSUrl('body') .'"></script>' . PHP_EOL;
     }
     $ep->setSubject(str_replace('</body>', $insert_body .'</body>', $ep->getSubject()));
+}
+
+/**
+ * Detects whether the current frontend template is one of the BS5 D2U templates.
+ */
+function rex_d2u_helper_is_current_bs5_template(): bool
+{
+    $current_article = rex_article::getCurrent();
+    if (!$current_article instanceof rex_article) {
+        return false;
+    }
+
+    $template = new rex_template($current_article->getTemplateId());
+    $template_key = str_replace('d2u_', '', (string) $template->getKey());
+
+    return in_array($template_key, ['00-2', '01-2', '02-2', '02-3', '03-3', '03-4', '04-4', '04-7', '05-2', '06-2'], true);
 }
 
 /**

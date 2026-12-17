@@ -75,6 +75,21 @@ if (!$d2u_helper->hasConfig('default_lang')) {
     $d2u_helper->setConfig('default_lang', rex_clang::getStartId());
 }
 
+// Set article secondary button color fallback to primary color on update/reinstall
+if (
+    !$d2u_helper->hasConfig('article_color_button_secondary')
+    || '' === (string) $d2u_helper->getConfig('article_color_button_secondary', '')
+    || '#4e4e4e' === strtolower((string) $d2u_helper->getConfig('article_color_button_secondary', ''))
+) {
+    $d2u_helper->setConfig('article_color_button_secondary', (string) $d2u_helper->getConfig('article_color_h', '#ffba23'));
+}
+if (!$d2u_helper->hasConfig('dark_article_color_button_secondary') || '' === (string) $d2u_helper->getConfig('dark_article_color_button_secondary', '')) {
+    $dark_primary = (string) $d2u_helper->getConfig('dark_article_color_h', '');
+    if ('' !== $dark_primary) {
+        $d2u_helper->setConfig('dark_article_color_button_secondary', $dark_primary);
+    }
+}
+
 // Update settings to 2.0.0
 if ($d2u_helper->hasConfig('footer_facebook_icon')) {
     $d2u_helper->removeConfig('footer_facebook_icon');

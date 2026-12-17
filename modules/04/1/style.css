@@ -23,7 +23,7 @@
 	}
 }
 .maps-gdpr-hint button {
-	background-color: var(--article-color-h);
+	background-color: var(--article-color-button-secondary, var(--article-color-h));
 	color: var(--article-color-bg);
 	border: none;
 	margin-top: 15px;

@@ -187,6 +187,9 @@ class TemplateManager
         $d2u_templates[] = new Template('04-4',
             'Header Slider Template (BS5)',
             7);
+        $d2u_templates[] = new Template('04-7',
+            'Top Navigation Template (BS5)',
+            1);
         $d2u_templates[] = new Template('05-2',
             'Double Logo Template (BS5)',
             2);

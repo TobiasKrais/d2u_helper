@@ -3,8 +3,8 @@
     border-top-left-radius: 0;
 }
 .btn-default {
-	background-color: var(--article-color-h);
-	border: 1px solid var(--article-color-h);
+	background-color: var(--article-color-button-secondary, var(--article-color-h));
+	border: 1px solid var(--article-color-button-secondary, var(--article-color-h));
 	color: var(--article-color-bg);
 }
 input:invalid, textarea:invalid {

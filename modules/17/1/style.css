@@ -20,7 +20,7 @@
     transition: background-color 0.3s;
 }
 .googleplaces-indicators button.active {
-    background-color: var(--article-color-h);
+    background-color: var(--article-color-button-secondary, var(--article-color-h));
 }
 .googleplaces-quote {
     border: none;

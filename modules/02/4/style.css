@@ -35,8 +35,8 @@
 	padding-bottom: 15px;
 }
 .d2u_helper_mod_02_4_content button {
-	background-color: var(--article-color-h);
-	border: 1px solid var(--article-color-h);
+	background-color: var(--article-color-button-secondary, var(--article-color-h));
+	border: 1px solid var(--article-color-button-secondary, var(--article-color-h));
 	color: var(--article-color-bg);
 	padding: 5px 15px;
 	width: 100%;

@@ -1,0 +1,58 @@
+.d2u_helper_mod_03_7_wrapper {
+	align-items: flex-end;
+	background-position: center center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	display: flex;
+	min-height: 340px;
+	padding: 10rem 0 1.5rem 0;
+}
+
+.d2u_helper_mod_03_7_content {
+	background-color: color-mix(in srgb, var(--article-color-bg) 88%, transparent);
+	border-radius: 1rem;
+	box-shadow: 0 0.75rem 1.5rem color-mix(in srgb, var(--article-color-h) 20%, transparent);
+	color: var(--article-color-h);
+	padding: 1.5rem;
+	-webkit-backdrop-filter: blur(2px);
+	backdrop-filter: blur(2px);
+}
+
+.d2u_helper_mod_03_7_content,
+.d2u_helper_mod_03_7_text,
+.d2u_helper_mod_03_7_text p,
+.d2u_helper_mod_03_7_text li {
+	color: var(--article-color-h);
+}
+
+.d2u_helper_mod_03_7_heading {
+	color: var(--article-color-h);
+	margin-top: 0;
+}
+
+.d2u_helper_mod_03_7_text *:last-child {
+	margin-bottom: 0;
+}
+
+.d2u_helper_mod_03_7_button {
+	margin-top: 1rem;
+}
+
+[data-bs-theme="dark"] .d2u_helper_mod_03_7_content,
+[data-bs-theme="dark"] .d2u_helper_mod_03_7_text,
+[data-bs-theme="dark"] .d2u_helper_mod_03_7_text p,
+[data-bs-theme="dark"] .d2u_helper_mod_03_7_text li,
+[data-bs-theme="dark"] .d2u_helper_mod_03_7_heading {
+	color: var(--navi-color-font);
+}
+
+@media screen and (min-width: 768px) {
+	.d2u_helper_mod_03_7_wrapper {
+		min-height: 420px;
+		padding: 30rem 0 2rem 0;
+	}
+
+	.d2u_helper_mod_03_7_content {
+		padding: 2rem;
+	}
+}

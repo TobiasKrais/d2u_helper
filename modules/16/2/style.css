@@ -1,6 +1,6 @@
 .btn-primary, .btn-primary:visited {
-    background-color: var(--article-color-h) !important;
-    border: none !important;
+    background-color: var(--article-color-button-secondary, var(--article-color-h)) !important;
+    border-color: var(--article-color-button-secondary, var(--article-color-h)) !important;
     color: #fff !important;
 }
 .btn-primary:hover {
@@ -9,10 +9,10 @@
 }
 .btn-secondary, .btn-secondary:visited {
     background-color: transparent !important;
-    border: 2px solid var(--article-color-h) !important;
-    color: var(--article-color-h) !important;
+    border: 2px solid var(--article-color-button-secondary, var(--article-color-h)) !important;
+    color: var(--article-color-button-secondary, var(--article-color-h)) !important;
 }
 .btn-secondary:hover {
-    background-color: var(--article-color-h) !important;
+    background-color: var(--article-color-button-secondary, var(--article-color-h)) !important;
     color: #fff !important;
 }

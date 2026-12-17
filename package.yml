@@ -52,6 +52,7 @@ default_config:
     article_color_h: '#ffba23'
     article_color_bg: '#ffffff'
     article_color_box: '#eeeeee'
+    article_color_button_secondary: '#ffba23'
     footer_color_bg: '#4e4e4e'
     footer_color_box: '#a7a7a7'
     include_menu: 'none'

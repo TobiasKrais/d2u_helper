@@ -14,7 +14,7 @@
 	border-radius: 0;
 }
 .search_it_yform_button {
-	background-color: var(--article-color-h);
+	background-color: var(--article-color-button-secondary, var(--article-color-h));
 	border: none;
 	color: white;
 	height: 50px;
@@ -35,7 +35,7 @@
 	width: 100%;
 }
 .search_it-button {
-	background-color: var(--article-color-h);
+	background-color: var(--article-color-button-secondary, var(--article-color-h));
 	border: none;
 	position: absolute;
 	right: 0;
@@ -106,7 +106,7 @@
 	width: 2.5em;
 }
 .search_it-hits .pagination li.current, .search_it-hits .pagination li:hover, .search_it-hits .pagination a:hover {
-	background-color: var(--article-color-h);
+	background-color: var(--article-color-button-secondary, var(--article-color-h));
 	color: var(--article-color-bg);
 	text-decoration: none;
 	transition: background-color 300ms ease-out;
@@ -156,7 +156,7 @@ body > .ac_results:last-child {
 }
 
 .ac_over {
-    background-color: var(--article-color-h);
+    background-color: var(--article-color-button-secondary, var(--article-color-h));
     color: var(--article-color-bg) !important;
     cursor: pointer;
 }

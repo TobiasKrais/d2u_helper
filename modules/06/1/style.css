@@ -44,7 +44,7 @@
 	z-index: 3;
 }
 .youtube-play-button button {
-	background-color: var(--article-color-h);
+	background-color: var(--article-color-button-secondary, var(--article-color-h));
 	border: none;
 	border-radius: 100%;
 	padding: 20px;

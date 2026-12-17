@@ -67,6 +67,7 @@ $d2u_template_manager->showManagerList();
 	<li><b>02-3 Header Pic Template 2026 (BS5)</b><br>
 		Modernes Bootstrap 5 Template mit Dark Mode Unterstützung. Kein jQuery erforderlich.<br>
 		<a href="https://www.coaching-spross.de/" target="_blank">Coaching Spross</a><br>
+		<a href="https://meier-elektrotechnik.de/" target="_blank">Meier Elektrotechnik</a><br>
 	</li>
 	<li><b>03-1 Immo Template - 2 Columns (BS4)</b><br>
 		Template eignet sich für das D2U Immo Addon, funktioniert aber auch ohne das Addon.<br>
@@ -96,6 +97,10 @@ $d2u_template_manager->showManagerList();
 	</li>
 	<li><b>04-4 Header Slider Template (BS5)</b><br>
 		Bootstrap 5 Variante von 04-1/04-2/04-3. Vereint Slogan, Slider und optionale News-Spalte in einem Template. Kein jQuery erforderlich.<br>
+	</li>
+	<li><b>04-7 Top Navigation Template (BS5)</b><br>
+		Bootstrap 5 Template mit Navigation oben (Logo links, Navigation mittig, Sprachwähler und Dark-Mode-Schalter rechts), ohne Headerfoto. Kein jQuery erforderlich.<br>
+		<a href="https://kuttler-schanktechnik.de/" target="_blank">Kuttler Schanktechnik</a><br>
 	</li>
 	<li><b>05-1 Double Logo Template (BS4)</b><br>
 		<a href="https://kita-am-baechle.de/" target="_blank">KiTa am Bächle</a><br>

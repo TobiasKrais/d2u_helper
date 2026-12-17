@@ -228,6 +228,9 @@ class ModuleManager
         $modules[] = new Module('03-6',
             '360° Bild (BS5)',
             3);
+        $modules[] = new Module('03-7',
+            'Hero Picture mit Content-Block (BS5)',
+            1);
         $modules[] = new Module('04-1',
             'Google Maps Karte (BS4, deprecated)',
             16);
@@ -285,6 +288,9 @@ class ModuleManager
         $modules[] = new Module('10-4',
             'Box mit Downloads (BS5)',
             3);
+        $modules[] = new Module('10-5',
+            'Boxen mit Bild, Text und Button (BS5)',
+            1);
         $modules[] = new Module('11-1',
             'YForm Kontaktformular (DSGVO kompatibel) (BS4, deprecated)',
             14);
@@ -329,6 +335,9 @@ class ModuleManager
             3);
         $modules[] = new Module('18-1',
             'Strukturierte Daten (schema.org JSON-LD)',
+            1);
+        $modules[] = new Module('18-2',
+            'FAQ Accordion mit Tag-Filter (BS5)',
             1);
         // 20-x reserved for D2U Addresss
         // 21-x reserved for D2U History

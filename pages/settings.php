@@ -70,7 +70,7 @@ if (!$invalidCsrf && 'save' === filter_input(INPUT_POST, 'btn_save')) {
     // Validate hex color values to prevent CSS injection. Invalid values are dropped (empty string).
     $colorKeys = ['navi_color_bg', 'navi_color_font', 'navi_color_hover_bg', 'navi_color_hover_font',
         'subhead_color_bg', 'subhead_color_font',
-        'article_color_bg', 'article_color_h', 'article_color_box',
+        'article_color_bg', 'article_color_h', 'article_color_box', 'article_color_button_secondary',
         'footer_color_bg', 'footer_color_box', 'footer_color_font'];
     foreach ($colorKeys as $colorKey) {
         if (array_key_exists($colorKey, $settings)) {
@@ -216,6 +216,7 @@ if (!$invalidCsrf && 'save' === filter_input(INPUT_POST, 'btn_save')) {
                         BackendHelper::form_input_color_pair('d2u_helper_settings_subhead_color_font', 'settings[subhead_color_font]', (string) rex_config::get('d2u_helper', 'subhead_color_font'), 'settings[dark_subhead_color_font]', (string) rex_config::get('d2u_helper', 'dark_subhead_color_font'));
                         BackendHelper::form_input_color_pair('d2u_helper_settings_article_color_bg', 'settings[article_color_bg]', (string) rex_config::get('d2u_helper', 'article_color_bg'), 'settings[dark_article_color_bg]', (string) rex_config::get('d2u_helper', 'dark_article_color_bg'));
                         BackendHelper::form_input_color_pair('d2u_helper_settings_article_color_h', 'settings[article_color_h]', (string) rex_config::get('d2u_helper', 'article_color_h'), 'settings[dark_article_color_h]', (string) rex_config::get('d2u_helper', 'dark_article_color_h'));
+                        BackendHelper::form_input_color_pair('d2u_helper_settings_article_color_button_secondary', 'settings[article_color_button_secondary]', (string) rex_config::get('d2u_helper', 'article_color_button_secondary'), 'settings[dark_article_color_button_secondary]', (string) rex_config::get('d2u_helper', 'dark_article_color_button_secondary'));
                         BackendHelper::form_input_color_pair('d2u_helper_settings_article_color_box', 'settings[article_color_box]', (string) rex_config::get('d2u_helper', 'article_color_box'), 'settings[dark_article_color_box]', (string) rex_config::get('d2u_helper', 'dark_article_color_box'));
 
                         echo '<hr style="border-top: 1px solid #333">';

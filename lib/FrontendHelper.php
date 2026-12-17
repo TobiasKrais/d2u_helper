@@ -61,7 +61,7 @@ class FrontendHelper
 
         $colors = ['navi_color_bg', 'navi_color_font', 'navi_color_hover_bg', 'navi_color_hover_font',
             'subhead_color_bg', 'subhead_color_font',
-            'article_color_bg', 'article_color_h', 'article_color_box',
+            'article_color_bg', 'article_color_h', 'article_color_box', 'article_color_button_secondary',
             'footer_color_bg', 'footer_color_box', 'footer_color_font'];
 
         // Light mode variables (:root)
@@ -75,6 +75,11 @@ class FrontendHelper
                 $css_var_name = str_replace('_', '-', $color);
                 $vars[] = '    --' . $css_var_name . ': ' . $sanitized . ';';
             }
+        }
+        // Explicitly map secondary article button color even if hasConfig() is false
+        $secondaryButtonColor = BackendHelper::sanitizeHexColor((string) $d2u_helper->getConfig('article_color_button_secondary', ''));
+        if ('' !== $secondaryButtonColor) {
+            $vars[] = '    --article-color-button-secondary: ' . $secondaryButtonColor . ';';
         }
 
         // Generate 10% alpha variant of article_color_h (append hex alpha 1A ≈ 10%)
@@ -110,6 +115,11 @@ class FrontendHelper
                 $css_var_name = str_replace('_', '-', $color);
                 $dark_vars[] = '    --' . $css_var_name . ': ' . $sanitized . ';';
             }
+        }
+        // Explicitly map dark secondary article button color even if hasConfig() is false
+        $secondaryButtonColorDark = BackendHelper::sanitizeHexColor((string) $d2u_helper->getConfig('dark_article_color_button_secondary', ''));
+        if ('' !== $secondaryButtonColorDark) {
+            $dark_vars[] = '    --article-color-button-secondary: ' . $secondaryButtonColorDark . ';';
         }
 
         // Generate dark mode alpha variants
@@ -147,7 +157,7 @@ class FrontendHelper
         // Apply template color settings
         $colors = ['navi_color_bg', 'navi_color_font', 'navi_color_hover_bg', 'navi_color_hover_font',
             'subhead_color_bg', 'subhead_color_font',
-            'article_color_bg', 'article_color_h', 'article_color_box',
+            'article_color_bg', 'article_color_h', 'article_color_box', 'article_color_button_secondary',
             'footer_color_bg', 'footer_color_box', 'footer_color_font'];
         foreach ($colors as $color) {
             if ($d2u_helper->hasConfig($color)) {
