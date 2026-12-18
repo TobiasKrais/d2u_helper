@@ -337,8 +337,8 @@ class ModuleManager
             'Strukturierte Daten (schema.org JSON-LD)',
             1);
         $modules[] = new Module('18-2',
-            'FAQ Accordion mit Tag-Filter (BS5)',
-            1);
+            'FAQ Accordion mit Tag-Filter',
+            2);
         // 20-x reserved for D2U Addresss
         // 21-x reserved for D2U History
         // 22-x reserved for D2U Staff

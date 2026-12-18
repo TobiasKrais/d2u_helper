@@ -14,7 +14,7 @@
 }
 
 .d2u_helper_module_18_2_tag {
-	background: var(--article-color-box);
+	background: var(--article-color-box, transparent);
 	border: 1px solid var(--article-color-h);
 	border-radius: 999px;
 	color: var(--article-color-h);
@@ -27,11 +27,11 @@
 }
 
 .d2u_helper_module_18_2_list {
-	border-top: 1px solid var(--article-color-h10);
+	border-top: 1px solid var(--article-color-h10, rgba(0, 0, 0, 0.1));
 }
 
 .d2u_helper_module_18_2_item {
-	border-bottom: 1px solid var(--article-color-h10);
+	border-bottom: 1px solid var(--article-color-h10, rgba(0, 0, 0, 0.1));
 }
 
 .d2u_helper_module_18_2_question {

@@ -19,6 +19,7 @@
 	<div class="panel-body">
 		<p>2.4.1-DEV</p>
 		<ul>
+			<li>Änderung: Modul 18-2 „FAQ Accordion mit Tag-Filter" ist jetzt für BS4 und BS5 freigegeben (Filter „Beide"). Die Ausgabe nutzt native <code>&lt;details&gt;/&lt;summary&gt;</code>-Elemente mit eigenem CSS/JS und ist damit Bootstrap-unabhängig; das Styling greift auf die Template-Variablen <code>--article-color-*</code> zu. Für BS4-Templates ohne <code>--article-color-box</code>/<code>--article-color-h10</code> wurden CSS-Fallbacks ergänzt.</li>
 		</ul>
 		<p>2.4.0</p>
 		<ul>
