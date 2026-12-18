@@ -50,7 +50,7 @@ foreach ($items as $item) {
     }
 }
 
-echo '<div class="d2u_helper_module_18_2" data-faq>';
+echo '<div class="col-12 d2u_helper_module_18_2" data-faq>';
 if ('' !== $heading) {
     echo '<h2 class="d2u_helper_module_18_2_heading">'. rex_escape($heading) .'</h2>';
 }
