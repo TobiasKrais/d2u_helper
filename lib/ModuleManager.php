@@ -278,7 +278,7 @@ class ModuleManager
             3);
         $modules[] = new Module('10-1',
             'Box mit Bild und Ueberschrift',
-            6);
+            7);
         $modules[] = new Module('10-2',
             'Box mit Bild und Text',
             8);

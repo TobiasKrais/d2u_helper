@@ -2,7 +2,7 @@
 /* d2u_translate: 1:text */
     $picture_type = 'REX_VALUE[3]';
     $same_height = 'REX_VALUE[17]' === 'true' ? ' same-height' : ''; /** @phpstan-ignore-line */
-    $heading = (string) 'REX_VALUE[1]';
+    $heading = html_entity_decode((string) 'REX_VALUE[1]', ENT_QUOTES | ENT_HTML5, 'UTF-8'); /** @phpstan-ignore-line */
     $heading_allowed_tags = ['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'b', 'p'];
     $heading_type = in_array((string) 'REX_VALUE[2]', $heading_allowed_tags, true) ? (string) 'REX_VALUE[2]' : 'b'; /** @phpstan-ignore-line */
 ?>

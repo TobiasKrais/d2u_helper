@@ -19,7 +19,7 @@
 	<div class="panel-body">
 		<p>2.4.1-DEV</p>
 		<ul>
-			<li>Bugfix Überschriften-Doppelkodierung in den Texteditor-Modulen 01-2, 01-5, 02-4 und 02-9 (BS4): Enthielt die Überschrift ein Sonderzeichen wie <code>'</code>, wurde es im Frontend als <code>&amp;#039;</code> ausgegeben. Die bereits (ggf. vorkodiert) gespeicherte Überschrift wird jetzt vor der Ausgabe per <code>html_entity_decode(..., ENT_QUOTES | ENT_HTML5)</code> normalisiert und erst dann einmalig mit <code>rex_escape</code> ausgegeben – konsistent mit den übrigen Headline-Modulen (02-1 ff.).</li>
+			<li>Bugfix Überschriften-Doppelkodierung in den Texteditor-/Box-Modulen 01-2, 01-5, 02-4, 02-9 und 10-1 (BS4): Enthielt die Überschrift ein Sonderzeichen wie <code>'</code>, wurde es im Frontend als <code>&amp;#039;</code> ausgegeben. Die bereits (ggf. vorkodiert) gespeicherte Überschrift wird jetzt vor der Ausgabe per <code>html_entity_decode(..., ENT_QUOTES | ENT_HTML5)</code> normalisiert und erst dann einmalig mit <code>rex_escape</code> ausgegeben – konsistent mit den übrigen Headline-Modulen (02-1 ff.).</li>
 			<li>Änderung: Modul 18-2 „FAQ Accordion mit Tag-Filter" ist jetzt für BS4 und BS5 freigegeben (Filter „Beide"). Die Ausgabe nutzt native <code>&lt;details&gt;/&lt;summary&gt;</code>-Elemente mit eigenem CSS/JS und ist damit Bootstrap-unabhängig; das Styling greift auf die Template-Variablen <code>--article-color-*</code> zu. Für BS4-Templates ohne <code>--article-color-box</code>/<code>--article-color-h10</code> wurden CSS-Fallbacks ergänzt. Zudem umschließt die Ausgabe jetzt ein <code>col-12</code>, damit das Modul – wie die übrigen Module – korrekt in der <code>.row</code> des Inhaltsbereichs sitzt und die volle Breite inkl. Gutter nutzt.</li>
 		</ul>
 		<p>2.4.0</p>
