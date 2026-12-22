@@ -4,7 +4,7 @@
 $cols = 0 === (int) 'REX_VALUE[20]' ? 8 : (int) 'REX_VALUE[20]'; /** @phpstan-ignore-line */
 $offset_lg = (int) 'REX_VALUE[17]' > 0 ? ' me-lg-auto ms-lg-auto ' : ''; /** @phpstan-ignore-line */
 
-$heading = (string) 'REX_VALUE[1]'; /** @phpstan-ignore-line */
+$heading = html_entity_decode((string) 'REX_VALUE[1]', ENT_QUOTES | ENT_HTML5, 'UTF-8'); /** @phpstan-ignore-line */
 $heading_allowed_tags = ['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'b', 'p'];
 $heading_type = in_array((string) 'REX_VALUE[13]', $heading_allowed_tags, true) ? (string) 'REX_VALUE[13]' : 'b'; /** @phpstan-ignore-line */
 $same_height = 'REX_VALUE[5]' === 'true' ? 'same-height ' : ''; /** @phpstan-ignore-line */

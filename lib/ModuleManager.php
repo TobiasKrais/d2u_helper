@@ -167,7 +167,7 @@ class ModuleManager
             16);
         $modules[] = new Module('01-2',
             'Texteditor mit Bild und Überschrift (BS4, deprecated)',
-            21);
+            22);
         $modules[] = new Module('01-3',
             'Texteditor in Alertbox (BS4, deprecated)',
             4);
@@ -176,7 +176,7 @@ class ModuleManager
             3);
         $modules[] = new Module('01-5',
             'Texteditor mit Bild und Überschrift (BS5)',
-            3);
+            4);
         $modules[] = new Module('01-6',
             'Texteditor in Alertbox (BS5)',
             3);
@@ -191,7 +191,7 @@ class ModuleManager
             12);
         $modules[] = new Module('02-4',
             'Überschrift mit Hintergrundbild und 2 Buttons (BS4, deprecated)',
-            3);
+            4);
         $modules[] = new Module('02-5',
             'Inhaltsverzeichnis der Überschriften (BS4, deprecated)',
             1);
@@ -206,7 +206,7 @@ class ModuleManager
             4);
         $modules[] = new Module('02-9',
             'Überschrift mit Hintergrundbild und 2 Buttons (BS5)',
-            3);
+            4);
         $modules[] = new Module('02-10',
             'Inhaltsverzeichnis der Überschriften (BS5)',
             2);
